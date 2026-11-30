@@ -1,6 +1,18 @@
 window.PILLYZE_REVIEWS = [
   {
     "store": "google_play",
+    "date": "2026-11-29",
+    "rating": 5,
+    "content": "다이어트에 도움이 되는거같음"
+  },
+  {
+    "store": "google_play",
+    "date": "2026-11-29",
+    "rating": 2,
+    "content": "매번 제가 음식 기록해달라고 하는 시간으로 식사 기록해달라고 얘기하는데 AI 가 안먹네요ㅜ 꼭 한번씩 더 이야기해야 알아듣고 어제는 제가 한번도 먹지 않았던 음식이 저녁에 기록되어 있었어요.... 정말 잘쓰고 있고 이거로 4키로는 감량했는데 좀 아쉽네요..."
+  },
+  {
+    "store": "google_play",
     "date": "2026-11-27",
     "rating": 5,
     "content": "지립니다 정말 좋어요"
@@ -21090,4 +21102,4 @@ window.PILLYZE_REVIEWS = [
     "content": "남자친구 따라서 칼로리 트랙킹 해보고자 깔았는데 너무 좋아요! 이용도 직관적이고 ai 기능도 진짜 똑똑한 것 같아요. 주변에 추천하고 있어요!!"
   }
 ];
-window.PILLYZE_UPDATED_AT = "2026-11-29 21:39";
+window.PILLYZE_UPDATED_AT = "2026-11-30 22:36";
