@@ -3283,6 +3283,12 @@ window.MEALLIGRAM_REVIEWS = [
   },
   {
     "store": "app_store",
+    "date": "2026-11-30",
+    "rating": 5,
+    "content": "4년 넘게 사용하고 있는 앱입니다 식단 기록과 몇 년전 뭘 먹었는지 추억팔이도 같이 할 수 있고… 이미 좋은데도 계속 꾸준히 발전하고 있어서 신기해요 이제 절대 없으면 못 사는 앱이에요 멋진 앱 만들어주셔서 감사합니다🤤❤️"
+  },
+  {
+    "store": "app_store",
     "date": "2026-11-25",
     "rating": 3,
     "content": "회사명까지 제대로 입력해도 전혀 연관없는 음식만 뜸"
@@ -6480,4 +6486,4 @@ window.MEALLIGRAM_REVIEWS = [
     "content": "굳굳"
   }
 ];
-window.MEALLIGRAM_UPDATED_AT = "2026-12-02 06:58";
+window.MEALLIGRAM_UPDATED_AT = "2026-12-03 11:12";
