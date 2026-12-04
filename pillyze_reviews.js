@@ -1,6 +1,12 @@
 window.PILLYZE_REVIEWS = [
   {
     "store": "google_play",
+    "date": "2026-12-02",
+    "rating": 5,
+    "content": "다 좋은데 대변언제 갔는지 이런 기능도 있으면 좋겠어요. 물알람도 1시간마다 가능하다던지"
+  },
+  {
+    "store": "google_play",
     "date": "2026-11-29",
     "rating": 5,
     "content": "다이어트에 도움이 되는거같음"
@@ -21102,4 +21108,4 @@ window.PILLYZE_REVIEWS = [
     "content": "남자친구 따라서 칼로리 트랙킹 해보고자 깔았는데 너무 좋아요! 이용도 직관적이고 ai 기능도 진짜 똑똑한 것 같아요. 주변에 추천하고 있어요!!"
   }
 ];
-window.PILLYZE_UPDATED_AT = "2026-12-03 12:10";
+window.PILLYZE_UPDATED_AT = "2026-12-04 13:14";
