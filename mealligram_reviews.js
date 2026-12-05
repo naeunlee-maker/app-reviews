@@ -3283,6 +3283,18 @@ window.MEALLIGRAM_REVIEWS = [
   },
   {
     "store": "app_store",
+    "date": "2026-12-03",
+    "rating": 5,
+    "content": "갑자기 친구 사진이 하나도 안 뜨고 업데이트를 해도 그대로네여ㅠ"
+  },
+  {
+    "store": "app_store",
+    "date": "2026-12-02",
+    "rating": 1,
+    "content": "탈퇴를 했는데도 돈이 나갔어요 확인 부탁드립니다\n애플안에서도 해지가 안됨"
+  },
+  {
+    "store": "app_store",
     "date": "2026-11-30",
     "rating": 5,
     "content": "4년 넘게 사용하고 있는 앱입니다 식단 기록과 몇 년전 뭘 먹었는지 추억팔이도 같이 할 수 있고… 이미 좋은데도 계속 꾸준히 발전하고 있어서 신기해요 이제 절대 없으면 못 사는 앱이에요 멋진 앱 만들어주셔서 감사합니다🤤❤️"
@@ -6486,4 +6498,4 @@ window.MEALLIGRAM_REVIEWS = [
     "content": "굳굳"
   }
 ];
-window.MEALLIGRAM_UPDATED_AT = "2026-12-05 20:54";
+window.MEALLIGRAM_UPDATED_AT = "2026-12-05 21:39";
