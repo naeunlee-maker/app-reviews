@@ -2149,12 +2149,6 @@ window.PILLYZE_REVIEWS = [
   },
   {
     "store": "google_play",
-    "date": "2026-04-01",
-    "rating": 5,
-    "content": "앱을 사용하고 나서 먹음음식들을 올리며 바로 칼로리를 알 수 있어서 칼로리를 조절하는데 많은 도움이 되었습니다!"
-  },
-  {
-    "store": "google_play",
     "date": "2026-03-31",
     "rating": 5,
     "content": "다이어트자기 힘들었는데 나에게 맞는 정보를 제공해주어서 도움이 많이 되었어요"
@@ -11935,12 +11929,6 @@ window.PILLYZE_REVIEWS = [
   },
   {
     "store": "google_play",
-    "date": "2023-07-31",
-    "rating": 5,
-    "content": "굳굳귣굳"
-  },
-  {
-    "store": "google_play",
     "date": "2023-07-30",
     "rating": 3,
     "content": "야간근무자한테 아쉬운 어플이네요...전오후가 아침식사시간인데 시간설정 잘하라고하고.. 출근길에 하루가 어땠냐고 물어보고 편리성을 못느끼네요"
@@ -21108,4 +21096,4 @@ window.PILLYZE_REVIEWS = [
     "content": "남자친구 따라서 칼로리 트랙킹 해보고자 깔았는데 너무 좋아요! 이용도 직관적이고 ai 기능도 진짜 똑똑한 것 같아요. 주변에 추천하고 있어요!!"
   }
 ];
-window.PILLYZE_UPDATED_AT = "2026-12-04 13:49";
+window.PILLYZE_UPDATED_AT = "2026-12-05 20:54";
