@@ -3283,6 +3283,12 @@ window.MEALLIGRAM_REVIEWS = [
   },
   {
     "store": "app_store",
+    "date": "2026-12-06",
+    "rating": 3,
+    "content": "무료사용자이긴한데 초반보다 광고횟수나 시청시간이 너무 많아졌어요. 시간지나서 끄기 버튼 눌러도 또 광고 또 광고. \n그리고 음식 검색도 띄어쓰기나 이런것땜에 검색 안되는 제품도 많고, 제품이 좀 많이 적어요. 제품등록하기 누른것들은 언제 반영될련지…"
+  },
+  {
+    "store": "app_store",
     "date": "2026-12-03",
     "rating": 5,
     "content": "갑자기 친구 사진이 하나도 안 뜨고 업데이트를 해도 그대로네여ㅠ"
@@ -6498,4 +6504,4 @@ window.MEALLIGRAM_REVIEWS = [
     "content": "굳굳"
   }
 ];
-window.MEALLIGRAM_UPDATED_AT = "2026-12-07 23:15";
+window.MEALLIGRAM_UPDATED_AT = "2026-12-08 23:22";
