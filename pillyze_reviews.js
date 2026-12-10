@@ -1,6 +1,12 @@
 window.PILLYZE_REVIEWS = [
   {
     "store": "google_play",
+    "date": "2026-12-09",
+    "rating": 5,
+    "content": "동생이 쓴대서 써봤는데 귀엽고 사용하기 편합니다."
+  },
+  {
+    "store": "google_play",
     "date": "2026-12-08",
     "rating": 1,
     "content": "서버터짐, 다른앱으로 갈아탐"
@@ -21144,4 +21150,4 @@ window.PILLYZE_REVIEWS = [
     "content": "남자친구 따라서 칼로리 트랙킹 해보고자 깔았는데 너무 좋아요! 이용도 직관적이고 ai 기능도 진짜 똑똑한 것 같아요. 주변에 추천하고 있어요!!"
   }
 ];
-window.PILLYZE_UPDATED_AT = "2026-12-10 02:23";
+window.PILLYZE_UPDATED_AT = "2026-12-11 03:06";
