@@ -1,6 +1,12 @@
 window.PILLYZE_REVIEWS = [
   {
     "store": "google_play",
+    "date": "2026-12-10",
+    "rating": 3,
+    "content": "식단, 운동, 수분 섭취량 등을 기록할 수 있어서 만족스러워요 다만 주 수요층이 여성일텐데 아직 생리주기를 기록하는 기능이 없어서 아쉽네요 생리도 다이어트에 영향을 많이 끼치니까 기능을 만들면 좋을 것 같아요"
+  },
+  {
+    "store": "google_play",
     "date": "2026-12-09",
     "rating": 5,
     "content": "동생이 쓴대서 써봤는데 귀엽고 사용하기 편합니다."
@@ -21150,4 +21156,4 @@ window.PILLYZE_REVIEWS = [
     "content": "남자친구 따라서 칼로리 트랙킹 해보고자 깔았는데 너무 좋아요! 이용도 직관적이고 ai 기능도 진짜 똑똑한 것 같아요. 주변에 추천하고 있어요!!"
   }
 ];
-window.PILLYZE_UPDATED_AT = "2026-12-11 03:57";
+window.PILLYZE_UPDATED_AT = "2026-12-12 04:30";
