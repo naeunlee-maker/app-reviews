@@ -1,6 +1,12 @@
 window.PASTA_REVIEWS = [
   {
     "store": "google_play",
+    "date": "2026-12-24",
+    "rating": 5,
+    "content": "나 하린"
+  },
+  {
+    "store": "google_play",
     "date": "2026-12-15",
     "rating": 4,
     "content": "정상의로돌아옴감사"
@@ -5952,4 +5958,4 @@ window.PASTA_REVIEWS = [
     "content": "예전엔 밥 먹고 바로 앉아 있다가 졸리면 그냥 피곤한 줄 알았는데, 이 앱에서 식후 혈당 반응이랑 걸음수를 같이 보니 더 신경 쓰이더라구요! 거창한 운동은 아니어도 밥 먹고 조금 걷게 되고, 먹은 메뉴와 체중 변화까지 같이 보니까 다이어트 습관을 만들기 좋습니다."
   }
 ];
-window.PASTA_UPDATED_AT = "2026-12-24 19:57";
+window.PASTA_UPDATED_AT = "2026-12-25 19:28";
