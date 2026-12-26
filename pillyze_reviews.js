@@ -17035,6 +17035,12 @@ window.PILLYZE_REVIEWS = [
   },
   {
     "store": "app_store",
+    "date": "2026-12-23",
+    "rating": 3,
+    "content": "굳이 위에 ai 미리보기 있어야하나요? 그전이 더 잘보이고 좋았던거같아요"
+  },
+  {
+    "store": "app_store",
     "date": "2026-12-21",
     "rating": 5,
     "content": "참 이만한 간편하고 좋은 다이어트 앱 없긴한데 유료가 많이 생겼네요 에이아이 코치 솔직하게 잘말해줘서 너무 좋은데 유료라서 못쓰는게 아쉽 ㅠ"
@@ -21246,4 +21252,4 @@ window.PILLYZE_REVIEWS = [
     "content": "남자친구 따라서 칼로리 트랙킹 해보고자 깔았는데 너무 좋아요! 이용도 직관적이고 ai 기능도 진짜 똑똑한 것 같아요. 주변에 추천하고 있어요!!"
   }
 ];
-window.PILLYZE_UPDATED_AT = "2026-12-25 20:07";
+window.PILLYZE_UPDATED_AT = "2026-12-26 18:55";
