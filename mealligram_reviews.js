@@ -6534,4 +6534,4 @@ window.MEALLIGRAM_REVIEWS = [
     "content": "굳굳"
   }
 ];
-window.MEALLIGRAM_UPDATED_AT = "2026-12-27 19:44";
+window.MEALLIGRAM_UPDATED_AT = "2026-12-28 20:26";
