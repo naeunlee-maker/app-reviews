@@ -4173,12 +4173,6 @@ window.PILLYZE_REVIEWS = [
     "store": "google_play",
     "date": "2025-10-03",
     "rating": 5,
-    "content": "식단외에도 운동 기타등등 모두 통계모드에서 일주일 평균으로 볼수있었으면 좋겠어요"
-  },
-  {
-    "store": "google_play",
-    "date": "2025-10-03",
-    "rating": 5,
     "content": "음식사진 올리면 탄수화물 지방 단백질의 적정한 량을 알려주고, 부족한 부분이나 인지 못했던 부분을 알려줘서 좋아요"
   },
   {
@@ -17035,6 +17029,12 @@ window.PILLYZE_REVIEWS = [
   },
   {
     "store": "app_store",
+    "date": "2026-12-27",
+    "rating": 1,
+    "content": "하루에 몇번을 띄웁니까"
+  },
+  {
+    "store": "app_store",
     "date": "2026-12-26",
     "rating": 5,
     "content": "만족합니다^^"
@@ -21264,4 +21264,4 @@ window.PILLYZE_REVIEWS = [
     "content": "남자친구 따라서 칼로리 트랙킹 해보고자 깔았는데 너무 좋아요! 이용도 직관적이고 ai 기능도 진짜 똑똑한 것 같아요. 주변에 추천하고 있어요!!"
   }
 ];
-window.PILLYZE_UPDATED_AT = "2026-12-28 21:30";
+window.PILLYZE_UPDATED_AT = "2026-12-29 19:55";
