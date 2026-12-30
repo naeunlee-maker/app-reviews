@@ -1,6 +1,12 @@
 window.ROUTION_REVIEWS = [
   {
     "store": "google_play",
+    "date": "2026-12-29",
+    "rating": 5,
+    "content": "균형있는 식사의 필요성 느낌!!"
+  },
+  {
+    "store": "google_play",
     "date": "2026-12-25",
     "rating": 5,
     "content": "좋아요"
@@ -1344,4 +1350,4 @@ window.ROUTION_REVIEWS = [
     "content": "깔끔하고 다 좋은데요ㅠㅠ 입력하는 시간이 디폴트가 아니라 사진 불러와서 입력할 땐 그 사진이 찍힌시간으로 가져오면 안될까요? 차차 수정되겠거니 했는데 아직도 그대로라 말해봅니다! 식사 때 마다 매번 입력하긴 어렵고 잊을 때도 많아서 추후에 입력하는 편인데 시간 다 바꿔줘야해서 불편해요"
   }
 ];
-window.ROUTION_UPDATED_AT = "2026-12-29 20:42";
+window.ROUTION_UPDATED_AT = "2026-12-30 19:42";
