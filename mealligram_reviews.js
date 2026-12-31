@@ -37,12 +37,6 @@ window.MEALLIGRAM_REVIEWS = [
   },
   {
     "store": "google_play",
-    "date": "2026-06-30",
-    "rating": 5,
-    "content": "사용한지 11일째고 3일 전부터 식단을 공유한 사진이 서로에게 뜨지 않습니다.....+++추가 리뷰+++업데이트 후 1시간 뒤에 다시 되는거 같습니다! 밀리 화이팅!"
-  },
-  {
-    "store": "google_play",
     "date": "2026-06-29",
     "rating": 4,
     "content": "딱 필요한 기능만 있어서 너무 좋아요 친구랑 식단이랑 운동기록 공유중인데 서로의 식단 사진 안보이는 오류가 너무 잦아요... 이점 빼곤 너무 좋아요"
@@ -6534,4 +6528,4 @@ window.MEALLIGRAM_REVIEWS = [
     "content": "굳굳"
   }
 ];
-window.MEALLIGRAM_UPDATED_AT = "2026-12-30 20:18";
+window.MEALLIGRAM_UPDATED_AT = "2026-12-31 19:51";
