@@ -16911,12 +16911,6 @@ window.PILLYZE_REVIEWS = [
     "store": "google_play",
     "date": "2022-03-23",
     "rating": 5,
-    "content": "60이 되면 건강 염려증이 생기기 마련인데 건강분석을 해주는 친절한 필라이즈 탱큐^^"
-  },
-  {
-    "store": "google_play",
-    "date": "2022-03-23",
-    "rating": 5,
     "content": "50대로 접어들어 노화가 진행됨이 실감됩니다. 필요한 영양제 추천으로 많은 도움이 되네요. 검강검진 결과와 유전자 검사 결과를 함께 참고하고 있습니다."
   },
   {
@@ -21300,4 +21294,4 @@ window.PILLYZE_REVIEWS = [
     "content": "남자친구 따라서 칼로리 트랙킹 해보고자 깔았는데 너무 좋아요! 이용도 직관적이고 ai 기능도 진짜 똑똑한 것 같아요. 주변에 추천하고 있어요!!"
   }
 ];
-window.PILLYZE_UPDATED_AT = "2026-12-31 20:38";
+window.PILLYZE_UPDATED_AT = "2027-01-01 20:00";
